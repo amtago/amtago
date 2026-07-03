@@ -13,8 +13,11 @@ I architect, automate, and scale mission-critical infrastructure — from fintec
 ## Tech Stack
 
 **Cloud & Infrastructure:** AWS · Azure · OpenShift
+
 **Orchestration & GitOps:** Kubernetes · Helm · ArgoCD · Rancher Fleet
+
 **Automation & CI/CD:** Terraform · Ansible · Python · GitHub Actions · GitLab
+
 **Systems & Monitoring:** Dynatrace · BigPanda · Elastic Stack · SQL Server
 
 ## Certifications
