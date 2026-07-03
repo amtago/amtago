@@ -1,5 +1,3 @@
-# Hi, I'm Abdullah Tago Jr 👋
-
 **Platform & DevOps Engineer** | AWS · Kubernetes · IaC · GitOps
 
 I architect, automate, and scale mission-critical infrastructure — from fintech platforms to maritime defense systems. 10+ years turning fragile monoliths into resilient, cost-efficient cloud-native platforms.
